@@ -1,0 +1,27 @@
+{
+  "name": "チコクソウタイ｜遅刻・早退の記録と集計",
+  "short_name": "チコクソウタイ",
+  "description": "記録：名前をタップ→ 遅刻／早退／中抜け → 時刻（いまの時刻が入る）と理由（体調・通院・寝坊・家庭の用事・交通・その他）、連絡の有無（保護者から連絡あり／なし）、メモ。登校・下校の時刻から何時間目に当たるかを自動表示（時程は設定で）。集計",
+  "id": "/chikoku-soutai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
